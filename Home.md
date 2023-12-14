@@ -1,1 +1,8 @@
-Welcome to the zpaqfranz wiki!
+## zpaqfranz - next generation versioned archiver, Swiss army knife for the serious backup and disaster recovery manager
+### [TOP suggested read: double quotes](https://github.com/fcorbelli/zpaqfranz/wiki/Voodoo-double-quotes)
+### [HIGHLY suggested read: how to select file(s) in zpaq(franz)](https://github.com/fcorbelli/zpaqfranz/wiki/Voodoo-File-selection)
+
+### Look especially at the examples, they are often better than a thousand words  
+
+_Please be patient: write a wiki is not a funny job_
+
